@@ -1,14 +1,14 @@
 /* ==UserStyle==
 @name           Jenkins Compact Layout
 @description    Reduces the needed space on several pages for Jenkins and fixes some color issues.
-@name:de        Jenkins Kompaktes Layout
-@description:de Minimiert den Patz auf diversen Seiten von Jenkins und behebt eine Farbfehler
-@author         ollily2907
+@author         ollily
 @version        2021-11-24
-@license        CC BY-NC - Creative Commons Attribution-NonCommercial
-@homepageURL    https://userstyles.org/styles/189754/jenkins-compact-layout
-@supportURL     https://userstyles.org/styles/189754/jenkins-compact-layout
-@namespace      url(http://www.w3.org/1999/xhtml)
+@license        Apache License, Version 2.0
+@homepageURL    https://github.com/ollily/stylus-scripting
+@updateURL      https://cdn.jsdelivr.net/ollily/stylus-scripting/refs/heads/master/jenkins-compact-layout/jenkins-compact-layout.user.user.css
+@supportURL     https://github.com/ollily/stylus-scripting/issues
+@namespace      http://coding.glowa-net.com/appl/userstyle
+@preprocessor   default
 ==/UserStyle== */
 @-moz-document domain('www.jenkins.io'),
 regexp("^http.{0,1}://.+/jenkins/.*/(?!/.+/configure)"),

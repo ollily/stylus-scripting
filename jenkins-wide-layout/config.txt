@@ -10,4 +10,4 @@ https://www.jenkins.io
 
 <logo>
 
-CC BY-NC - Creative Commons Attribution-NonCommercial
+Apache License, Version 2.0
